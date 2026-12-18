@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Moto Racer Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud" class="hidden">
+      <div id="score">امتیاز: 0</div>
+      <div id="speed">0 km/h</div>
+      <div id="high-score">رکورد: 0</div>
+    </div>
+
+    <div id="touch-controls" class="hidden">
+      <div id="left-controls">
+        <button id="btn-left" class="touch-btn" type="button">◀</button>
+        <button id="btn-right" class="touch-btn" type="button">▶</button>
+      </div>
+      <div id="right-controls">
+        <button id="btn-brake" class="touch-btn" type="button">ترمز</button>
+        <button id="btn-gas" class="touch-btn" type="button">گاز</button>
+      </div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <h1>MOTO RACER</h1>
+      <p>با کلیدهای جهت‌دار یا دکمه‌های لمسی حرکت کن و از بین رقبا سبقت بگیر.</p>
+      <button id="btn-start" class="main-btn" type="button">شروع مسابقه</button>
+    </div>
+
+    <div id="game-over-screen" class="overlay hidden">
+      <h2>پایان مسابقه</h2>
+      <p id="final-score">امتیاز: 0</p>
+      <p id="new-record" class="hidden">رکورد جدید ثبت شد!</p>
+      <button id="btn-restart" class="main-btn" type="button">مسابقه مجدد</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+    "appId": "com.alireza.motoracer",
+    "appName": "Moto Racer Arcade",
+    "webDir": "www",
+    "server": {
+      "androidScheme": "https"
+    },
+    "android": {
+      "allowMixedContent": true
+    }
+  }
